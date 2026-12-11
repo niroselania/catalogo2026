@@ -204,7 +204,7 @@
     "color": "SMDB",
     "image": "assets/20270SMDB.jpg",
     "stock": {
-      "carrito": 19,
+      "carrito": 18,
       "local": 12,
       "rio": 0,
       "bariloche": 13,
@@ -218,7 +218,7 @@
         },
         {
           "size": "M",
-          "carrito": 6,
+          "carrito": 5,
           "local": 5,
           "rio": 0,
           "bariloche": 4
@@ -245,7 +245,7 @@
           "bariloche": 1
         }
       ],
-      "total": 44
+      "total": 43
     },
     "prices": {
       "withoutVat": 339900,
@@ -859,14 +859,14 @@
     "color": "BSNG",
     "image": "assets/20850BSNG.jpg",
     "stock": {
-      "carrito": 18,
+      "carrito": 17,
       "local": 11,
       "rio": 0,
       "bariloche": 12,
       "sizes": [
         {
           "size": "L",
-          "carrito": 6,
+          "carrito": 5,
           "local": 4,
           "rio": 0,
           "bariloche": 4
@@ -900,7 +900,7 @@
           "bariloche": 1
         }
       ],
-      "total": 41
+      "total": 40
     },
     "prices": {
       "withoutVat": 499900,
@@ -1044,7 +1044,7 @@
     "image": "assets/21151SMDB.jpg",
     "stock": {
       "carrito": 23,
-      "local": 22,
+      "local": 21,
       "rio": 0,
       "bariloche": 17,
       "sizes": [
@@ -1072,7 +1072,7 @@
         {
           "size": "36",
           "carrito": 6,
-          "local": 6,
+          "local": 5,
           "rio": 0,
           "bariloche": 4
         },
@@ -1091,7 +1091,7 @@
           "bariloche": 1
         }
       ],
-      "total": 62
+      "total": 61
     },
     "prices": {
       "withoutVat": 319900,
@@ -1228,7 +1228,7 @@
     "image": "assets/21495BLK.jpg",
     "stock": {
       "carrito": 13,
-      "local": 11,
+      "local": 10,
       "rio": 0,
       "bariloche": 13,
       "sizes": [
@@ -1256,7 +1256,7 @@
         {
           "size": "XL",
           "carrito": 4,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         },
@@ -1268,7 +1268,7 @@
           "bariloche": 1
         }
       ],
-      "total": 37
+      "total": 36
     },
     "prices": {
       "withoutVat": 239900,
@@ -1582,14 +1582,14 @@
     "image": "assets/21932NLHR.jpg",
     "stock": {
       "carrito": 13,
-      "local": 15,
+      "local": 14,
       "rio": 0,
       "bariloche": 15,
       "sizes": [
         {
           "size": "L",
           "carrito": 2,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 4
         },
@@ -1615,7 +1615,7 @@
           "bariloche": 3
         }
       ],
-      "total": 43
+      "total": 42
     },
     "prices": {
       "withoutVat": 219900,
@@ -1744,8 +1744,8 @@
     "color": "WSTO",
     "image": "assets/22030WSTO.jpg",
     "stock": {
-      "carrito": 11,
-      "local": 18,
+      "carrito": 10,
+      "local": 16,
       "rio": 0,
       "bariloche": 13,
       "sizes": [
@@ -1765,8 +1765,8 @@
         },
         {
           "size": "S",
-          "carrito": 5,
-          "local": 5,
+          "carrito": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 4
         },
@@ -1785,7 +1785,7 @@
           "bariloche": 1
         }
       ],
-      "total": 42
+      "total": 39
     },
     "prices": {
       "withoutVat": 219900,
@@ -2247,20 +2247,20 @@
     "color": "KALB",
     "image": "assets/22397KALB.jpg",
     "stock": {
-      "carrito": 10,
+      "carrito": 9,
       "local": 8,
       "rio": 0,
       "bariloche": 3,
       "sizes": [
         {
           "size": "ALL",
-          "carrito": 10,
+          "carrito": 9,
           "local": 8,
           "rio": 0,
           "bariloche": 3
         }
       ],
-      "total": 21
+      "total": 20
     },
     "prices": {
       "withoutVat": 79900,
@@ -2335,19 +2335,19 @@
     "image": "assets/22545PLBH.jpg",
     "stock": {
       "carrito": 8,
-      "local": 10,
+      "local": 9,
       "rio": 0,
       "bariloche": 3,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 8,
-          "local": 10,
+          "local": 9,
           "rio": 0,
           "bariloche": 3
         }
       ],
-      "total": 21
+      "total": 20
     },
     "prices": {
       "withoutVat": 79900,
@@ -2368,17 +2368,17 @@
       "carrito": 11,
       "local": 10,
       "rio": 0,
-      "bariloche": 6,
+      "bariloche": 5,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 11,
           "local": 10,
           "rio": 0,
-          "bariloche": 6
+          "bariloche": 5
         }
       ],
-      "total": 27
+      "total": 26
     },
     "prices": {
       "withoutVat": 79900,
@@ -2508,7 +2508,7 @@
     "image": "assets/22765SMDB.jpg",
     "stock": {
       "carrito": 23,
-      "local": 14,
+      "local": 15,
       "rio": 0,
       "bariloche": 7,
       "sizes": [
@@ -2522,7 +2522,7 @@
         {
           "size": "M",
           "carrito": 5,
-          "local": 3,
+          "local": 4,
           "rio": 0,
           "bariloche": 1
         },
@@ -2541,7 +2541,7 @@
           "bariloche": 2
         }
       ],
-      "total": 44
+      "total": 45
     },
     "prices": {
       "withoutVat": 219900,
@@ -3129,7 +3129,7 @@
     "image": "assets/23255LVT.jpg",
     "stock": {
       "carrito": 16,
-      "local": 13,
+      "local": 11,
       "rio": 0,
       "bariloche": 6,
       "sizes": [
@@ -3143,14 +3143,14 @@
         {
           "size": "M",
           "carrito": 5,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         },
         {
           "size": "S",
           "carrito": 5,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 1
         },
@@ -3162,7 +3162,7 @@
           "bariloche": 0
         }
       ],
-      "total": 35
+      "total": 33
     },
     "prices": {
       "withoutVat": 199900,
@@ -3242,7 +3242,7 @@
     "image": "assets/23260BCW.jpg",
     "stock": {
       "carrito": 19,
-      "local": 18,
+      "local": 17,
       "rio": 0,
       "bariloche": 14,
       "sizes": [
@@ -3256,7 +3256,7 @@
         {
           "size": "M",
           "carrito": 7,
-          "local": 6,
+          "local": 5,
           "rio": 0,
           "bariloche": 4
         },
@@ -3282,7 +3282,7 @@
           "bariloche": 3
         }
       ],
-      "total": 51
+      "total": 50
     },
     "prices": {
       "withoutVat": 219900,
@@ -3301,14 +3301,14 @@
     "image": "assets/23315BSNG.jpg",
     "stock": {
       "carrito": 22,
-      "local": 15,
+      "local": 14,
       "rio": 0,
       "bariloche": 12,
       "sizes": [
         {
           "size": "L",
           "carrito": 8,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         },
@@ -3341,7 +3341,7 @@
           "bariloche": 1
         }
       ],
-      "total": 49
+      "total": 48
     },
     "prices": {
       "withoutVat": 319900,
@@ -3596,7 +3596,7 @@
     "image": "assets/23325QVLT.jpg",
     "stock": {
       "carrito": 13,
-      "local": 16,
+      "local": 15,
       "rio": 0,
       "bariloche": 5,
       "sizes": [
@@ -3610,7 +3610,7 @@
         {
           "size": "M",
           "carrito": 4,
-          "local": 5,
+          "local": 4,
           "rio": 0,
           "bariloche": 0
         },
@@ -3629,7 +3629,7 @@
           "bariloche": 1
         }
       ],
-      "total": 34
+      "total": 33
     },
     "prices": {
       "withoutVat": 249900,
@@ -3975,7 +3975,7 @@
     "color": "BOB",
     "image": "assets/24142BOB.jpg",
     "stock": {
-      "carrito": 24,
+      "carrito": 23,
       "local": 23,
       "rio": 0,
       "bariloche": 16,
@@ -4003,13 +4003,13 @@
         },
         {
           "size": "XL",
-          "carrito": 6,
+          "carrito": 5,
           "local": 5,
           "rio": 0,
           "bariloche": 4
         }
       ],
-      "total": 63
+      "total": 62
     },
     "prices": {
       "withoutVat": 249900,
@@ -4202,7 +4202,7 @@
       "carrito": 21,
       "local": 14,
       "rio": 0,
-      "bariloche": 3,
+      "bariloche": 2,
       "sizes": [
         {
           "size": "L",
@@ -4216,7 +4216,7 @@
           "carrito": 4,
           "local": 3,
           "rio": 0,
-          "bariloche": 1
+          "bariloche": 0
         },
         {
           "size": "S",
@@ -4240,7 +4240,7 @@
           "bariloche": 1
         }
       ],
-      "total": 38
+      "total": 37
     },
     "prices": {
       "withoutVat": 249900,
@@ -4484,14 +4484,14 @@
     "color": "BLSG",
     "image": "assets/24498BLSG.jpg",
     "stock": {
-      "carrito": 20,
+      "carrito": 19,
       "local": 16,
       "rio": 3,
       "bariloche": 11,
       "sizes": [
         {
           "size": "L",
-          "carrito": 6,
+          "carrito": 5,
           "local": 4,
           "rio": 1,
           "bariloche": 2
@@ -4518,7 +4518,7 @@
           "bariloche": 3
         }
       ],
-      "total": 50
+      "total": 49
     },
     "prices": {
       "withoutVat": 99900,
@@ -4539,7 +4539,7 @@
     "image": "assets/24498BSNG.jpg",
     "stock": {
       "carrito": 12,
-      "local": 15,
+      "local": 14,
       "rio": 3,
       "bariloche": 9,
       "sizes": [
@@ -4553,7 +4553,7 @@
         {
           "size": "M",
           "carrito": 4,
-          "local": 6,
+          "local": 5,
           "rio": 1,
           "bariloche": 1
         },
@@ -4572,7 +4572,7 @@
           "bariloche": 2
         }
       ],
-      "total": 39
+      "total": 38
     },
     "prices": {
       "withoutVat": 99900,
@@ -4997,14 +4997,14 @@
     "image": "assets/24541RVGN.jpg",
     "stock": {
       "carrito": 11,
-      "local": 11,
+      "local": 10,
       "rio": 0,
       "bariloche": 12,
       "sizes": [
         {
           "size": "L",
           "carrito": 4,
-          "local": 3,
+          "local": 2,
           "rio": 0,
           "bariloche": 3
         },
@@ -5030,7 +5030,7 @@
           "bariloche": 4
         }
       ],
-      "total": 34
+      "total": 33
     },
     "prices": {
       "withoutVat": 209900,
@@ -5167,14 +5167,14 @@
     "image": "assets/24668BCBN.jpg",
     "stock": {
       "carrito": 18,
-      "local": 11,
+      "local": 10,
       "rio": 0,
       "bariloche": 5,
       "sizes": [
         {
           "size": "L",
           "carrito": 6,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 2
         },
@@ -5200,7 +5200,7 @@
           "bariloche": 1
         }
       ],
-      "total": 34
+      "total": 33
     },
     "prices": {
       "withoutVat": 169900,
@@ -5218,7 +5218,7 @@
     "color": "BLK",
     "image": "assets/24668BLK.jpg",
     "stock": {
-      "carrito": 25,
+      "carrito": 24,
       "local": 23,
       "rio": 0,
       "bariloche": 21,
@@ -5228,7 +5228,7 @@
           "carrito": 7,
           "local": 5,
           "rio": 0,
-          "bariloche": 6
+          "bariloche": 5
         },
         {
           "size": "M",
@@ -5246,10 +5246,10 @@
         },
         {
           "size": "XL",
-          "carrito": 7,
+          "carrito": 6,
           "local": 8,
           "rio": 0,
-          "bariloche": 3
+          "bariloche": 4
         },
         {
           "size": "XXL",
@@ -5259,7 +5259,7 @@
           "bariloche": 2
         }
       ],
-      "total": 69
+      "total": 68
     },
     "prices": {
       "withoutVat": 169900,
@@ -5329,14 +5329,14 @@
     "color": "BLSG",
     "image": "assets/24690BLSG.jpg",
     "stock": {
-      "carrito": 20,
+      "carrito": 19,
       "local": 16,
       "rio": 0,
       "bariloche": 13,
       "sizes": [
         {
           "size": "L",
-          "carrito": 5,
+          "carrito": 4,
           "local": 5,
           "rio": 0,
           "bariloche": 4
@@ -5363,7 +5363,7 @@
           "bariloche": 4
         }
       ],
-      "total": 49
+      "total": 48
     },
     "prices": {
       "withoutVat": 179900,
@@ -5739,15 +5739,15 @@
     "color": "FGE",
     "image": "assets/25490FGE.jpg",
     "stock": {
-      "carrito": 23,
-      "local": 12,
+      "carrito": 22,
+      "local": 11,
       "rio": 0,
       "bariloche": 14,
       "sizes": [
         {
           "size": "L",
           "carrito": 7,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 3
         },
@@ -5767,7 +5767,7 @@
         },
         {
           "size": "XL",
-          "carrito": 4,
+          "carrito": 3,
           "local": 5,
           "rio": 0,
           "bariloche": 3
@@ -5780,7 +5780,7 @@
           "bariloche": 1
         }
       ],
-      "total": 49
+      "total": 47
     },
     "prices": {
       "withoutVat": 319900,
@@ -5916,7 +5916,7 @@
     "color": "BLK",
     "image": "assets/25523BLK.jpg",
     "stock": {
-      "carrito": 184,
+      "carrito": 183,
       "local": 27,
       "rio": 6,
       "bariloche": 13,
@@ -5944,7 +5944,7 @@
         },
         {
           "size": "XL",
-          "carrito": 51,
+          "carrito": 50,
           "local": 4,
           "rio": 1,
           "bariloche": 3
@@ -5957,7 +5957,7 @@
           "bariloche": 3
         }
       ],
-      "total": 230
+      "total": 229
     },
     "prices": {
       "withoutVat": 299900,
@@ -6096,7 +6096,7 @@
       "carrito": 39,
       "local": 19,
       "rio": 0,
-      "bariloche": 14,
+      "bariloche": 13,
       "sizes": [
         {
           "size": "L",
@@ -6124,7 +6124,7 @@
           "carrito": 3,
           "local": 7,
           "rio": 0,
-          "bariloche": 4
+          "bariloche": 3
         },
         {
           "size": "XXL",
@@ -6134,7 +6134,7 @@
           "bariloche": 1
         }
       ],
-      "total": 72
+      "total": 71
     },
     "prices": {
       "withoutVat": 329900,
@@ -6568,14 +6568,14 @@
       "carrito": 12,
       "local": 15,
       "rio": 0,
-      "bariloche": 11,
+      "bariloche": 10,
       "sizes": [
         {
           "size": "L",
           "carrito": 5,
           "local": 6,
           "rio": 0,
-          "bariloche": 2
+          "bariloche": 1
         },
         {
           "size": "M",
@@ -6606,7 +6606,7 @@
           "bariloche": 1
         }
       ],
-      "total": 38
+      "total": 37
     },
     "prices": {
       "withoutVat": 299900,
@@ -6686,7 +6686,7 @@
     "image": "assets/25882BLK.jpg",
     "stock": {
       "carrito": 67,
-      "local": 28,
+      "local": 27,
       "rio": 0,
       "bariloche": 12,
       "sizes": [
@@ -6714,12 +6714,12 @@
         {
           "size": "XL",
           "carrito": 9,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         }
       ],
-      "total": 107
+      "total": 106
     },
     "prices": {
       "withoutVat": 239900,
@@ -6738,14 +6738,14 @@
     "image": "assets/25882RVGN.jpg",
     "stock": {
       "carrito": 14,
-      "local": 18,
+      "local": 16,
       "rio": 5,
       "bariloche": 8,
       "sizes": [
         {
           "size": "L",
           "carrito": 4,
-          "local": 5,
+          "local": 4,
           "rio": 2,
           "bariloche": 1
         },
@@ -6759,7 +6759,7 @@
         {
           "size": "S",
           "carrito": 3,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         },
@@ -6778,7 +6778,7 @@
           "bariloche": 1
         }
       ],
-      "total": 45
+      "total": 43
     },
     "prices": {
       "withoutVat": 239900,
@@ -6797,14 +6797,14 @@
     "image": "assets/25882STH.jpg",
     "stock": {
       "carrito": 23,
-      "local": 12,
+      "local": 13,
       "rio": 4,
-      "bariloche": 11,
+      "bariloche": 10,
       "sizes": [
         {
           "size": "L",
           "carrito": 5,
-          "local": 5,
+          "local": 6,
           "rio": 2,
           "bariloche": 2
         },
@@ -6827,7 +6827,7 @@
           "carrito": 6,
           "local": 2,
           "rio": 0,
-          "bariloche": 4
+          "bariloche": 3
         },
         {
           "size": "XXL",
@@ -6915,7 +6915,7 @@
     "image": "assets/26171AQT.jpg",
     "stock": {
       "carrito": 23,
-      "local": 22,
+      "local": 21,
       "rio": 0,
       "bariloche": 12,
       "sizes": [
@@ -6929,7 +6929,7 @@
         {
           "size": "M",
           "carrito": 8,
-          "local": 5,
+          "local": 4,
           "rio": 0,
           "bariloche": 3
         },
@@ -6955,7 +6955,7 @@
           "bariloche": 2
         }
       ],
-      "total": 57
+      "total": 56
     },
     "prices": {
       "withoutVat": 219900,
@@ -6974,7 +6974,7 @@
     "image": "assets/26171BLK.jpg",
     "stock": {
       "carrito": 38,
-      "local": 19,
+      "local": 18,
       "rio": 0,
       "bariloche": 14,
       "sizes": [
@@ -7002,7 +7002,7 @@
         {
           "size": "XL",
           "carrito": 10,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 4
         },
@@ -7014,7 +7014,7 @@
           "bariloche": 2
         }
       ],
-      "total": 71
+      "total": 70
     },
     "prices": {
       "withoutVat": 219900,
@@ -7033,9 +7033,9 @@
     "image": "assets/26176BLK.jpg",
     "stock": {
       "carrito": 21,
-      "local": 26,
+      "local": 25,
       "rio": 0,
-      "bariloche": 11,
+      "bariloche": 10,
       "sizes": [
         {
           "size": "L",
@@ -7047,9 +7047,9 @@
         {
           "size": "M",
           "carrito": 4,
-          "local": 5,
+          "local": 4,
           "rio": 0,
-          "bariloche": 2
+          "bariloche": 1
         },
         {
           "size": "S",
@@ -7073,7 +7073,7 @@
           "bariloche": 0
         }
       ],
-      "total": 58
+      "total": 56
     },
     "prices": {
       "withoutVat": 169900,
@@ -7387,7 +7387,7 @@
     "image": "assets/26278BLSG.jpg",
     "stock": {
       "carrito": 13,
-      "local": 18,
+      "local": 17,
       "rio": 0,
       "bariloche": 8,
       "sizes": [
@@ -7401,7 +7401,7 @@
         {
           "size": "M",
           "carrito": 4,
-          "local": 3,
+          "local": 2,
           "rio": 0,
           "bariloche": 1
         },
@@ -7427,7 +7427,7 @@
           "bariloche": 1
         }
       ],
-      "total": 39
+      "total": 38
     },
     "prices": {
       "withoutVat": 169900,
@@ -7446,7 +7446,7 @@
     "image": "assets/26278LVT.jpg",
     "stock": {
       "carrito": 16,
-      "local": 18,
+      "local": 17,
       "rio": 0,
       "bariloche": 11,
       "sizes": [
@@ -7460,7 +7460,7 @@
         {
           "size": "M",
           "carrito": 5,
-          "local": 5,
+          "local": 4,
           "rio": 0,
           "bariloche": 2
         },
@@ -7486,7 +7486,7 @@
           "bariloche": 0
         }
       ],
-      "total": 45
+      "total": 44
     },
     "prices": {
       "withoutVat": 169900,
@@ -7817,14 +7817,14 @@
     "color": "BLSG",
     "image": "assets/27611BLSG.jpg",
     "stock": {
-      "carrito": 14,
+      "carrito": 13,
       "local": 18,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "L",
-          "carrito": 3,
+          "carrito": 2,
           "local": 5,
           "rio": 0,
           "bariloche": 0
@@ -7858,7 +7858,7 @@
           "bariloche": 0
         }
       ],
-      "total": 32
+      "total": 31
     },
     "prices": {
       "withoutVat": 409900,
@@ -8163,7 +8163,7 @@
     "image": "assets/29157MJVK.jpg",
     "stock": {
       "carrito": 9,
-      "local": 13,
+      "local": 12,
       "rio": 0,
       "bariloche": 18,
       "sizes": [
@@ -8177,12 +8177,12 @@
         {
           "size": "S",
           "carrito": 5,
-          "local": 7,
+          "local": 6,
           "rio": 0,
           "bariloche": 9
         }
       ],
-      "total": 40
+      "total": 39
     },
     "prices": {
       "withoutVat": 109900,
@@ -8775,19 +8775,19 @@
     "image": "assets/33482WBSG.jpg",
     "stock": {
       "carrito": 10,
-      "local": 8,
+      "local": 7,
       "rio": 0,
       "bariloche": 3,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 10,
-          "local": 8,
+          "local": 7,
           "rio": 0,
           "bariloche": 3
         }
       ],
-      "total": 21
+      "total": 20
     },
     "prices": {
       "withoutVat": 89900,
@@ -8881,20 +8881,20 @@
     "color": "BLSG",
     "image": "assets/33590BLSG.jpg",
     "stock": {
-      "carrito": 2,
+      "carrito": 1,
       "local": 1,
       "rio": 0,
       "bariloche": 1,
       "sizes": [
         {
           "size": "ALL",
-          "carrito": 2,
+          "carrito": 1,
           "local": 1,
           "rio": 0,
           "bariloche": 1
         }
       ],
-      "total": 4
+      "total": 3
     },
     "prices": {
       "withoutVat": 109900,
@@ -9114,7 +9114,7 @@
     "color": "BCW",
     "image": "assets/37770BCW.jpg",
     "stock": {
-      "carrito": 36,
+      "carrito": 35,
       "local": 25,
       "rio": 6,
       "bariloche": 11,
@@ -9142,7 +9142,7 @@
         },
         {
           "size": "XL",
-          "carrito": 6,
+          "carrito": 5,
           "local": 5,
           "rio": 1,
           "bariloche": 2
@@ -9155,7 +9155,7 @@
           "bariloche": 0
         }
       ],
-      "total": 78
+      "total": 77
     },
     "prices": {
       "withoutVat": 99900,
@@ -9300,7 +9300,7 @@
     "color": "WHI",
     "image": "assets/37811WHI.jpg",
     "stock": {
-      "carrito": 6,
+      "carrito": 4,
       "local": 20,
       "rio": 0,
       "bariloche": 8,
@@ -9314,7 +9314,7 @@
         },
         {
           "size": "M",
-          "carrito": 5,
+          "carrito": 3,
           "local": 10,
           "rio": 0,
           "bariloche": 5
@@ -9327,7 +9327,7 @@
           "bariloche": 1
         }
       ],
-      "total": 34
+      "total": 32
     },
     "prices": {
       "withoutVat": 99900,
@@ -9398,14 +9398,14 @@
     "image": "assets/37839THI.jpg",
     "stock": {
       "carrito": 19,
-      "local": 18,
+      "local": 17,
       "rio": 0,
       "bariloche": 11,
       "sizes": [
         {
           "size": "L",
           "carrito": 8,
-          "local": 10,
+          "local": 9,
           "rio": 0,
           "bariloche": 6
         },
@@ -9431,7 +9431,7 @@
           "bariloche": 1
         }
       ],
-      "total": 48
+      "total": 47
     },
     "prices": {
       "withoutVat": 99900,
@@ -9898,7 +9898,7 @@
     "color": "BCBN",
     "image": "assets/37845BCBN.jpg",
     "stock": {
-      "carrito": 20,
+      "carrito": 19,
       "local": 17,
       "rio": 0,
       "bariloche": 8,
@@ -9926,7 +9926,7 @@
         },
         {
           "size": "XL",
-          "carrito": 3,
+          "carrito": 2,
           "local": 3,
           "rio": 0,
           "bariloche": 1
@@ -9939,7 +9939,7 @@
           "bariloche": 1
         }
       ],
-      "total": 45
+      "total": 44
     },
     "prices": {
       "withoutVat": 99900,
@@ -10189,7 +10189,7 @@
     "color": "UDNL",
     "image": "assets/37850UDNL.jpg",
     "stock": {
-      "carrito": 12,
+      "carrito": 11,
       "local": 12,
       "rio": 4,
       "bariloche": 11,
@@ -10210,7 +10210,7 @@
         },
         {
           "size": "S",
-          "carrito": 3,
+          "carrito": 2,
           "local": 4,
           "rio": 1,
           "bariloche": 3
@@ -10230,7 +10230,7 @@
           "bariloche": 1
         }
       ],
-      "total": 39
+      "total": 38
     },
     "prices": {
       "withoutVat": 99900,
@@ -10371,7 +10371,7 @@
       "carrito": 11,
       "local": 10,
       "rio": 0,
-      "bariloche": 8,
+      "bariloche": 7,
       "sizes": [
         {
           "size": "L",
@@ -10385,7 +10385,7 @@
           "carrito": 2,
           "local": 4,
           "rio": 0,
-          "bariloche": 3
+          "bariloche": 2
         },
         {
           "size": "S",
@@ -10409,7 +10409,7 @@
           "bariloche": 0
         }
       ],
-      "total": 29
+      "total": 28
     },
     "prices": {
       "withoutVat": 99900,
@@ -10817,7 +10817,7 @@
     "image": "assets/37877BLK.jpg",
     "stock": {
       "carrito": 23,
-      "local": 31,
+      "local": 30,
       "rio": 0,
       "bariloche": 18,
       "sizes": [
@@ -10831,7 +10831,7 @@
         {
           "size": "M",
           "carrito": 11,
-          "local": 7,
+          "local": 6,
           "rio": 0,
           "bariloche": 4
         },
@@ -10857,7 +10857,7 @@
           "bariloche": 1
         }
       ],
-      "total": 72
+      "total": 71
     },
     "prices": {
       "withoutVat": 109900,
@@ -10876,7 +10876,7 @@
     "image": "assets/37877BLSG.jpg",
     "stock": {
       "carrito": 30,
-      "local": 32,
+      "local": 31,
       "rio": 6,
       "bariloche": 23,
       "sizes": [
@@ -10890,7 +10890,7 @@
         {
           "size": "M",
           "carrito": 11,
-          "local": 9,
+          "local": 8,
           "rio": 2,
           "bariloche": 6
         },
@@ -10916,7 +10916,7 @@
           "bariloche": 1
         }
       ],
-      "total": 91
+      "total": 90
     },
     "prices": {
       "withoutVat": 109900,
@@ -10993,8 +10993,8 @@
     "color": "NENA",
     "image": "assets/37880NENA.jpg",
     "stock": {
-      "carrito": 26,
-      "local": 23,
+      "carrito": 25,
+      "local": 22,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
@@ -11008,7 +11008,7 @@
         {
           "size": "M",
           "carrito": 10,
-          "local": 6,
+          "local": 5,
           "rio": 0,
           "bariloche": 0
         },
@@ -11021,13 +11021,13 @@
         },
         {
           "size": "XL",
-          "carrito": 2,
+          "carrito": 1,
           "local": 7,
           "rio": 0,
           "bariloche": 0
         }
       ],
-      "total": 49
+      "total": 47
     },
     "prices": {
       "withoutVat": 129900,
@@ -11047,14 +11047,14 @@
     "color": "UDNL",
     "image": "assets/37880UDNL.jpg",
     "stock": {
-      "carrito": 21,
+      "carrito": 19,
       "local": 18,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "L",
-          "carrito": 6,
+          "carrito": 5,
           "local": 5,
           "rio": 0,
           "bariloche": 0
@@ -11075,13 +11075,13 @@
         },
         {
           "size": "XL",
-          "carrito": 2,
+          "carrito": 1,
           "local": 6,
           "rio": 0,
           "bariloche": 0
         }
       ],
-      "total": 39
+      "total": 37
     },
     "prices": {
       "withoutVat": 129900,
@@ -11153,17 +11153,17 @@
     "color": "INBK",
     "image": "assets/37882INBK.jpg",
     "stock": {
-      "carrito": 20,
-      "local": 10,
+      "carrito": 18,
+      "local": 9,
       "rio": 0,
-      "bariloche": 2,
+      "bariloche": 1,
       "sizes": [
         {
           "size": "L",
-          "carrito": 7,
-          "local": 8,
+          "carrito": 5,
+          "local": 7,
           "rio": 0,
-          "bariloche": 1
+          "bariloche": 0
         },
         {
           "size": "M",
@@ -11187,7 +11187,7 @@
           "bariloche": 1
         }
       ],
-      "total": 32
+      "total": 28
     },
     "prices": {
       "withoutVat": 99900,
@@ -11206,7 +11206,7 @@
     "image": "assets/37882SHRB.jpg",
     "stock": {
       "carrito": 13,
-      "local": 15,
+      "local": 14,
       "rio": 0,
       "bariloche": 11,
       "sizes": [
@@ -11234,12 +11234,12 @@
         {
           "size": "XL",
           "carrito": 2,
-          "local": 3,
+          "local": 2,
           "rio": 0,
           "bariloche": 2
         }
       ],
-      "total": 39
+      "total": 38
     },
     "prices": {
       "withoutVat": 99900,
@@ -11258,28 +11258,28 @@
     "image": "assets/37882UDNL.jpg",
     "stock": {
       "carrito": 22,
-      "local": 13,
+      "local": 9,
       "rio": 6,
       "bariloche": 1,
       "sizes": [
         {
           "size": "L",
           "carrito": 8,
-          "local": 3,
+          "local": 2,
           "rio": 2,
           "bariloche": 0
         },
         {
           "size": "M",
           "carrito": 7,
-          "local": 5,
+          "local": 3,
           "rio": 2,
           "bariloche": 0
         },
         {
           "size": "S",
           "carrito": 3,
-          "local": 1,
+          "local": 0,
           "rio": 1,
           "bariloche": 0
         },
@@ -11298,7 +11298,7 @@
           "bariloche": 0
         }
       ],
-      "total": 42
+      "total": 38
     },
     "prices": {
       "withoutVat": 99900,
@@ -11476,19 +11476,19 @@
     "image": "assets/38289FGE.jpg",
     "stock": {
       "carrito": 20,
-      "local": 2,
+      "local": 1,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 20,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 0
         }
       ],
-      "total": 22
+      "total": 21
     },
     "prices": {
       "withoutVat": 79900,
@@ -12111,7 +12111,7 @@
     "image": "assets/39665INBK.jpg",
     "stock": {
       "carrito": 30,
-      "local": 25,
+      "local": 24,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
@@ -12139,7 +12139,7 @@
         {
           "size": "XL",
           "carrito": 4,
-          "local": 6,
+          "local": 5,
           "rio": 0,
           "bariloche": 0
         },
@@ -12151,7 +12151,7 @@
           "bariloche": 0
         }
       ],
-      "total": 55
+      "total": 54
     },
     "prices": {
       "withoutVat": 219900,
@@ -12358,14 +12358,14 @@
     "image": "assets/39724BBSN.jpg",
     "stock": {
       "carrito": 30,
-      "local": 25,
+      "local": 24,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "L",
           "carrito": 10,
-          "local": 6,
+          "local": 5,
           "rio": 0,
           "bariloche": 0
         },
@@ -12398,7 +12398,7 @@
           "bariloche": 0
         }
       ],
-      "total": 55
+      "total": 54
     },
     "prices": {
       "withoutVat": 219900,
@@ -12632,7 +12632,7 @@
     "image": "assets/39733BLSG.jpg",
     "stock": {
       "carrito": 15,
-      "local": 12,
+      "local": 11,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
@@ -12653,7 +12653,7 @@
         {
           "size": "S",
           "carrito": 4,
-          "local": 5,
+          "local": 4,
           "rio": 0,
           "bariloche": 0
         },
@@ -12672,7 +12672,7 @@
           "bariloche": 0
         }
       ],
-      "total": 27
+      "total": 26
     },
     "prices": {
       "withoutVat": 219900,
@@ -12854,14 +12854,14 @@
     "image": "assets/40040BSNG.jpg",
     "stock": {
       "carrito": 16,
-      "local": 6,
+      "local": 4,
       "rio": 0,
       "bariloche": 4,
       "sizes": [
         {
           "size": "L",
           "carrito": 3,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 1
         },
@@ -12889,12 +12889,12 @@
         {
           "size": "XS",
           "carrito": 2,
-          "local": 1,
+          "local": 0,
           "rio": 0,
           "bariloche": 0
         }
       ],
-      "total": 26
+      "total": 24
     },
     "prices": {
       "withoutVat": 419900,
@@ -12972,7 +12972,7 @@
     "image": "assets/40101AQT.jpg",
     "stock": {
       "carrito": 17,
-      "local": 12,
+      "local": 11,
       "rio": 0,
       "bariloche": 10,
       "sizes": [
@@ -12986,7 +12986,7 @@
         {
           "size": "M",
           "carrito": 5,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         },
@@ -13012,7 +13012,7 @@
           "bariloche": 1
         }
       ],
-      "total": 39
+      "total": 38
     },
     "prices": {
       "withoutVat": 299900,
@@ -13030,7 +13030,7 @@
     "color": "BLK",
     "image": "assets/40101BLK.jpg",
     "stock": {
-      "carrito": 20,
+      "carrito": 19,
       "local": 18,
       "rio": 0,
       "bariloche": 12,
@@ -13058,7 +13058,7 @@
         },
         {
           "size": "XL",
-          "carrito": 4,
+          "carrito": 3,
           "local": 2,
           "rio": 0,
           "bariloche": 4
@@ -13071,7 +13071,7 @@
           "bariloche": 1
         }
       ],
-      "total": 50
+      "total": 49
     },
     "prices": {
       "withoutVat": 299900,
@@ -13320,14 +13320,14 @@
     "color": "BCBN",
     "image": "assets/40236BCBN.jpg",
     "stock": {
-      "carrito": 16,
+      "carrito": 15,
       "local": 14,
       "rio": 0,
       "bariloche": 8,
       "sizes": [
         {
           "size": "L",
-          "carrito": 5,
+          "carrito": 4,
           "local": 4,
           "rio": 0,
           "bariloche": 3
@@ -13361,7 +13361,7 @@
           "bariloche": 0
         }
       ],
-      "total": 38
+      "total": 37
     },
     "prices": {
       "withoutVat": 249900,
@@ -13382,7 +13382,7 @@
       "carrito": 23,
       "local": 18,
       "rio": 3,
-      "bariloche": 11,
+      "bariloche": 10,
       "sizes": [
         {
           "size": "L",
@@ -13396,7 +13396,7 @@
           "carrito": 6,
           "local": 5,
           "rio": 1,
-          "bariloche": 1
+          "bariloche": 0
         },
         {
           "size": "S",
@@ -13420,7 +13420,7 @@
           "bariloche": 1
         }
       ],
-      "total": 55
+      "total": 54
     },
     "prices": {
       "withoutVat": 249900,
@@ -13439,14 +13439,14 @@
     "image": "assets/40236SMDB.jpg",
     "stock": {
       "carrito": 20,
-      "local": 16,
+      "local": 15,
       "rio": 3,
       "bariloche": 9,
       "sizes": [
         {
           "size": "L",
           "carrito": 2,
-          "local": 4,
+          "local": 3,
           "rio": 1,
           "bariloche": 1
         },
@@ -13479,7 +13479,7 @@
           "bariloche": 1
         }
       ],
-      "total": 48
+      "total": 47
     },
     "prices": {
       "withoutVat": 249900,
@@ -13500,7 +13500,7 @@
       "carrito": 18,
       "local": 17,
       "rio": 0,
-      "bariloche": 10,
+      "bariloche": 9,
       "sizes": [
         {
           "size": "L",
@@ -13514,7 +13514,7 @@
           "carrito": 5,
           "local": 4,
           "rio": 0,
-          "bariloche": 4
+          "bariloche": 3
         },
         {
           "size": "S",
@@ -13538,7 +13538,7 @@
           "bariloche": 1
         }
       ],
-      "total": 45
+      "total": 44
     },
     "prices": {
       "withoutVat": 249900,
@@ -13618,7 +13618,7 @@
       "carrito": 15,
       "local": 4,
       "rio": 0,
-      "bariloche": 9,
+      "bariloche": 8,
       "sizes": [
         {
           "size": "L",
@@ -13639,7 +13639,7 @@
           "carrito": 5,
           "local": -1,
           "rio": 0,
-          "bariloche": 2
+          "bariloche": 1
         },
         {
           "size": "XL",
@@ -13656,7 +13656,7 @@
           "bariloche": 1
         }
       ],
-      "total": 28
+      "total": 27
     },
     "prices": {
       "withoutVat": 249900,
@@ -13736,14 +13736,14 @@
       "carrito": 24,
       "local": 19,
       "rio": 0,
-      "bariloche": 8,
+      "bariloche": 7,
       "sizes": [
         {
           "size": "L",
           "carrito": 5,
           "local": 3,
           "rio": 0,
-          "bariloche": 2
+          "bariloche": 1
         },
         {
           "size": "M",
@@ -13774,7 +13774,7 @@
           "bariloche": 0
         }
       ],
-      "total": 51
+      "total": 50
     },
     "prices": {
       "withoutVat": 409900,
@@ -13911,14 +13911,14 @@
     "image": "assets/40261QVLT.jpg",
     "stock": {
       "carrito": 18,
-      "local": 15,
+      "local": 14,
       "rio": 5,
-      "bariloche": 6,
+      "bariloche": 5,
       "sizes": [
         {
           "size": "L",
           "carrito": 2,
-          "local": 5,
+          "local": 4,
           "rio": 1,
           "bariloche": 1
         },
@@ -13948,10 +13948,10 @@
           "carrito": 3,
           "local": 0,
           "rio": 1,
-          "bariloche": 1
+          "bariloche": 0
         }
       ],
-      "total": 44
+      "total": 42
     },
     "prices": {
       "withoutVat": 409900,
@@ -14148,7 +14148,7 @@
     "color": "PNGR",
     "image": "assets/41665PNGR.jpg",
     "stock": {
-      "carrito": 4,
+      "carrito": 3,
       "local": 2,
       "rio": 0,
       "bariloche": 3,
@@ -14159,13 +14159,6 @@
           "local": 2,
           "rio": 0,
           "bariloche": 2
-        },
-        {
-          "size": "M",
-          "carrito": 1,
-          "local": 0,
-          "rio": 0,
-          "bariloche": 0
         },
         {
           "size": "S",
@@ -14182,7 +14175,7 @@
           "bariloche": 0
         }
       ],
-      "total": 9
+      "total": 8
     },
     "prices": {
       "withoutVat": 279900,
@@ -15075,14 +15068,14 @@
     "color": "BCW",
     "image": "assets/42215BCW.jpg",
     "stock": {
-      "carrito": 9,
-      "local": 17,
+      "carrito": 8,
+      "local": 16,
       "rio": 0,
       "bariloche": 11,
       "sizes": [
         {
           "size": "L",
-          "carrito": 2,
+          "carrito": 1,
           "local": 4,
           "rio": 0,
           "bariloche": 2
@@ -15090,7 +15083,7 @@
         {
           "size": "M",
           "carrito": 3,
-          "local": 5,
+          "local": 4,
           "rio": 0,
           "bariloche": 4
         },
@@ -15116,7 +15109,7 @@
           "bariloche": 1
         }
       ],
-      "total": 37
+      "total": 35
     },
     "prices": {
       "withoutVat": 129900,
@@ -15134,14 +15127,14 @@
     "color": "FGE",
     "image": "assets/42215FGE.jpg",
     "stock": {
-      "carrito": 15,
+      "carrito": 14,
       "local": 24,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "L",
-          "carrito": 4,
+          "carrito": 3,
           "local": 6,
           "rio": 0,
           "bariloche": 0
@@ -15168,7 +15161,7 @@
           "bariloche": 0
         }
       ],
-      "total": 39
+      "total": 38
     },
     "prices": {
       "withoutVat": 129900,
@@ -15569,7 +15562,7 @@
     "image": "assets/44427BLK.jpg",
     "stock": {
       "carrito": 24,
-      "local": 21,
+      "local": 20,
       "rio": 0,
       "bariloche": 17,
       "sizes": [
@@ -15597,7 +15590,7 @@
         {
           "size": "XL",
           "carrito": 5,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         },
@@ -15609,7 +15602,7 @@
           "bariloche": 3
         }
       ],
-      "total": 62
+      "total": 61
     },
     "prices": {
       "withoutVat": 159900,
@@ -15804,7 +15797,7 @@
     "color": "BSLX",
     "image": "assets/44695BSLX.jpg",
     "stock": {
-      "carrito": 18,
+      "carrito": 17,
       "local": 14,
       "rio": 0,
       "bariloche": 9,
@@ -15818,7 +15811,7 @@
         },
         {
           "size": "M",
-          "carrito": 6,
+          "carrito": 5,
           "local": 5,
           "rio": 0,
           "bariloche": 2
@@ -15838,7 +15831,7 @@
           "bariloche": 2
         }
       ],
-      "total": 41
+      "total": 40
     },
     "prices": {
       "withoutVat": 149900,
@@ -15912,15 +15905,15 @@
     "color": "LQVX",
     "image": "assets/44700LQVX.jpg",
     "stock": {
-      "carrito": 11,
-      "local": 15,
+      "carrito": 10,
+      "local": 14,
       "rio": 0,
       "bariloche": 10,
       "sizes": [
         {
           "size": "L",
           "carrito": 2,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 2
         },
@@ -15933,7 +15926,7 @@
         },
         {
           "size": "S",
-          "carrito": 4,
+          "carrito": 3,
           "local": 4,
           "rio": 0,
           "bariloche": 3
@@ -15953,7 +15946,7 @@
           "bariloche": 0
         }
       ],
-      "total": 36
+      "total": 34
     },
     "prices": {
       "withoutVat": 149900,
@@ -16205,7 +16198,7 @@
     "image": "assets/44720SBLX.jpg",
     "stock": {
       "carrito": 18,
-      "local": 1,
+      "local": 0,
       "rio": 0,
       "bariloche": 5,
       "sizes": [
@@ -16226,7 +16219,7 @@
         {
           "size": "S",
           "carrito": 7,
-          "local": 1,
+          "local": 0,
           "rio": 0,
           "bariloche": 0
         },
@@ -16245,7 +16238,7 @@
           "bariloche": 1
         }
       ],
-      "total": 24
+      "total": 23
     },
     "prices": {
       "withoutVat": 119900,
@@ -16607,14 +16600,14 @@
     "color": "FGNX",
     "image": "assets/44800FGNX.jpg",
     "stock": {
-      "carrito": 10,
-      "local": 14,
+      "carrito": 9,
+      "local": 13,
       "rio": 0,
-      "bariloche": 6,
+      "bariloche": 5,
       "sizes": [
         {
           "size": "L",
-          "carrito": 3,
+          "carrito": 2,
           "local": 3,
           "rio": 0,
           "bariloche": 1
@@ -16622,9 +16615,9 @@
         {
           "size": "M",
           "carrito": 5,
-          "local": 4,
+          "local": 3,
           "rio": 0,
-          "bariloche": 2
+          "bariloche": 1
         },
         {
           "size": "S",
@@ -16641,7 +16634,7 @@
           "bariloche": 2
         }
       ],
-      "total": 30
+      "total": 27
     },
     "prices": {
       "withoutVat": 199900,
@@ -16662,14 +16655,14 @@
     "image": "assets/44800GGNX.jpg",
     "stock": {
       "carrito": 11,
-      "local": 12,
+      "local": 10,
       "rio": 0,
       "bariloche": 12,
       "sizes": [
         {
           "size": "L",
           "carrito": 2,
-          "local": 5,
+          "local": 3,
           "rio": 0,
           "bariloche": 2
         },
@@ -16695,7 +16688,7 @@
           "bariloche": 4
         }
       ],
-      "total": 35
+      "total": 33
     },
     "prices": {
       "withoutVat": 199900,
@@ -16715,7 +16708,7 @@
     "color": "MLPX",
     "image": "assets/44805MLPX.jpg",
     "stock": {
-      "carrito": 12,
+      "carrito": 11,
       "local": 14,
       "rio": 0,
       "bariloche": 13,
@@ -16729,7 +16722,7 @@
         },
         {
           "size": "M",
-          "carrito": 4,
+          "carrito": 3,
           "local": 4,
           "rio": 0,
           "bariloche": 2
@@ -16756,7 +16749,7 @@
           "bariloche": 3
         }
       ],
-      "total": 39
+      "total": 38
     },
     "prices": {
       "withoutVat": 199900,
@@ -17114,14 +17107,14 @@
       "carrito": 0,
       "local": 9,
       "rio": 0,
-      "bariloche": 3,
+      "bariloche": 2,
       "sizes": [
         {
           "size": "L",
           "carrito": 0,
           "local": 4,
           "rio": 0,
-          "bariloche": 1
+          "bariloche": 0
         },
         {
           "size": "M",
@@ -17145,7 +17138,7 @@
           "bariloche": 2
         }
       ],
-      "total": 12
+      "total": 11
     },
     "prices": {
       "withoutVat": 199900,
@@ -17204,14 +17197,14 @@
     "image": "assets/45216GMLX.jpg",
     "stock": {
       "carrito": 22,
-      "local": 18,
+      "local": 17,
       "rio": 0,
       "bariloche": 10,
       "sizes": [
         {
           "size": "L",
           "carrito": 7,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 1
         },
@@ -17237,7 +17230,7 @@
           "bariloche": 3
         }
       ],
-      "total": 50
+      "total": 49
     },
     "prices": {
       "withoutVat": 99900,
@@ -17258,14 +17251,14 @@
     "color": "SHRX",
     "image": "assets/45216SHRX.jpg",
     "stock": {
-      "carrito": 17,
+      "carrito": 16,
       "local": 16,
       "rio": 0,
       "bariloche": 11,
       "sizes": [
         {
           "size": "L",
-          "carrito": 6,
+          "carrito": 5,
           "local": 3,
           "rio": 0,
           "bariloche": 3
@@ -17292,7 +17285,7 @@
           "bariloche": 3
         }
       ],
-      "total": 44
+      "total": 43
     },
     "prices": {
       "withoutVat": 99900,
@@ -17735,7 +17728,7 @@
     "color": "CMBX",
     "image": "assets/45479CMBX.jpg",
     "stock": {
-      "carrito": 8,
+      "carrito": 7,
       "local": 8,
       "rio": 0,
       "bariloche": 8,
@@ -17749,7 +17742,7 @@
         },
         {
           "size": "M",
-          "carrito": 3,
+          "carrito": 2,
           "local": 3,
           "rio": 0,
           "bariloche": 1
@@ -17769,7 +17762,7 @@
           "bariloche": 4
         }
       ],
-      "total": 24
+      "total": 23
     },
     "prices": {
       "withoutVat": 119900,
@@ -17788,14 +17781,14 @@
     "image": "assets/45479LMYX.jpg",
     "stock": {
       "carrito": 7,
-      "local": 13,
+      "local": 11,
       "rio": 0,
       "bariloche": 3,
       "sizes": [
         {
           "size": "L",
           "carrito": 3,
-          "local": 3,
+          "local": 2,
           "rio": 0,
           "bariloche": 0
         },
@@ -17809,7 +17802,7 @@
         {
           "size": "S",
           "carrito": 2,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 0
         },
@@ -17821,7 +17814,7 @@
           "bariloche": 2
         }
       ],
-      "total": 23
+      "total": 21
     },
     "prices": {
       "withoutVat": 119900,
@@ -17839,7 +17832,7 @@
     "color": "BSLX",
     "image": "assets/45490BSLX.jpg",
     "stock": {
-      "carrito": 9,
+      "carrito": 8,
       "local": 8,
       "rio": 0,
       "bariloche": 4,
@@ -17867,13 +17860,13 @@
         },
         {
           "size": "XL",
-          "carrito": 3,
+          "carrito": 2,
           "local": 4,
           "rio": 0,
           "bariloche": 1
         }
       ],
-      "total": 21
+      "total": 20
     },
     "prices": {
       "withoutVat": 119900,
@@ -18008,17 +18001,17 @@
       "carrito": 9,
       "local": 4,
       "rio": 2,
-      "bariloche": 3,
+      "bariloche": 2,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 9,
           "local": 4,
           "rio": 2,
-          "bariloche": 3
+          "bariloche": 2
         }
       ],
-      "total": 18
+      "total": 17
     },
     "prices": {
       "withoutVat": 279900,
@@ -18381,7 +18374,7 @@
     "color": "BLK",
     "image": "assets/48057BLK.jpg",
     "stock": {
-      "carrito": 15,
+      "carrito": 14,
       "local": 16,
       "rio": 0,
       "bariloche": 4,
@@ -18402,13 +18395,13 @@
         },
         {
           "size": "S",
-          "carrito": 6,
+          "carrito": 5,
           "local": 6,
           "rio": 0,
           "bariloche": 2
         }
       ],
-      "total": 35
+      "total": 34
     },
     "prices": {
       "withoutVat": 399900,
@@ -18536,19 +18529,19 @@
     "image": "assets/48262BLK.jpg",
     "stock": {
       "carrito": 0,
-      "local": 4,
+      "local": 3,
       "rio": 0,
       "bariloche": 3,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 0,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         }
       ],
-      "total": 7
+      "total": 6
     },
     "prices": {
       "withoutVat": 139900,
@@ -18567,19 +18560,19 @@
     "image": "assets/48262WSTO.jpg",
     "stock": {
       "carrito": 2,
-      "local": 7,
+      "local": 5,
       "rio": 0,
       "bariloche": 4,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 2,
-          "local": 7,
+          "local": 5,
           "rio": 0,
           "bariloche": 4
         }
       ],
-      "total": 13
+      "total": 11
     },
     "prices": {
       "withoutVat": 139900,
@@ -18893,19 +18886,19 @@
     "image": "assets/48835FDMG.jpg",
     "stock": {
       "carrito": 5,
-      "local": 2,
+      "local": 0,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 5,
-          "local": 2,
+          "local": 0,
           "rio": 0,
           "bariloche": 0
         }
       ],
-      "total": 7
+      "total": 5
     },
     "prices": {
       "withoutVat": 109900,
@@ -19263,19 +19256,19 @@
     "image": "assets/49105BLK.jpg",
     "stock": {
       "carrito": 3,
-      "local": 2,
+      "local": 1,
       "rio": 0,
       "bariloche": 1,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 3,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 1
         }
       ],
-      "total": 6
+      "total": 5
     },
     "prices": {
       "withoutVat": 799900,
@@ -19418,19 +19411,19 @@
     "image": "assets/49298KALB.jpg",
     "stock": {
       "carrito": 11,
-      "local": 8,
+      "local": 7,
       "rio": 0,
       "bariloche": 3,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 11,
-          "local": 8,
+          "local": 7,
           "rio": 0,
           "bariloche": 3
         }
       ],
-      "total": 22
+      "total": 21
     },
     "prices": {
       "withoutVat": 319900,
@@ -19543,20 +19536,20 @@
     "color": "BOB",
     "image": "assets/49307BOB.jpg",
     "stock": {
-      "carrito": 5,
+      "carrito": 4,
       "local": 1,
       "rio": 0,
       "bariloche": 1,
       "sizes": [
         {
           "size": "ALL",
-          "carrito": 5,
+          "carrito": 4,
           "local": 1,
           "rio": 0,
           "bariloche": 1
         }
       ],
-      "total": 7
+      "total": 6
     },
     "prices": {
       "withoutVat": 449900,
@@ -19575,19 +19568,19 @@
     "image": "assets/49307NGRY.jpg",
     "stock": {
       "carrito": 5,
-      "local": 4,
+      "local": 3,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 5,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 0
         }
       ],
-      "total": 9
+      "total": 8
     },
     "prices": {
       "withoutVat": 449900,
@@ -19641,17 +19634,17 @@
       "carrito": 7,
       "local": 5,
       "rio": 0,
-      "bariloche": 6,
+      "bariloche": 5,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 7,
           "local": 5,
           "rio": 0,
-          "bariloche": 6
+          "bariloche": 5
         }
       ],
-      "total": 18
+      "total": 17
     },
     "prices": {
       "withoutVat": 339900,
@@ -19731,20 +19724,20 @@
     "color": "BOB",
     "image": "assets/49343BOB.jpg",
     "stock": {
-      "carrito": 6,
+      "carrito": 5,
       "local": 5,
       "rio": 0,
       "bariloche": 1,
       "sizes": [
         {
           "size": "ALL",
-          "carrito": 6,
+          "carrito": 5,
           "local": 5,
           "rio": 0,
           "bariloche": 1
         }
       ],
-      "total": 12
+      "total": 11
     },
     "prices": {
       "withoutVat": 369900,
@@ -20110,19 +20103,19 @@
     "image": "assets/49362NGRY.jpg",
     "stock": {
       "carrito": 7,
-      "local": 4,
+      "local": 3,
       "rio": 3,
       "bariloche": 8,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 7,
-          "local": 4,
+          "local": 3,
           "rio": 3,
           "bariloche": 8
         }
       ],
-      "total": 22
+      "total": 21
     },
     "prices": {
       "withoutVat": 79900,
@@ -20205,17 +20198,17 @@
       "carrito": 8,
       "local": 7,
       "rio": 3,
-      "bariloche": 8,
+      "bariloche": 6,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 8,
           "local": 7,
           "rio": 3,
-          "bariloche": 8
+          "bariloche": 6
         }
       ],
-      "total": 26
+      "total": 24
     },
     "prices": {
       "withoutVat": 99900,
@@ -20298,19 +20291,19 @@
     "image": "assets/49372KALB.jpg",
     "stock": {
       "carrito": 6,
-      "local": 1,
+      "local": 0,
       "rio": 0,
       "bariloche": 4,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 6,
-          "local": 1,
+          "local": 0,
           "rio": 0,
           "bariloche": 4
         }
       ],
-      "total": 11
+      "total": 10
     },
     "prices": {
       "withoutVat": 139900,
@@ -20518,20 +20511,20 @@
     "color": "BLK",
     "image": "assets/49448BLK.jpg",
     "stock": {
-      "carrito": 3,
-      "local": 7,
+      "carrito": 2,
+      "local": 6,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "ALL",
-          "carrito": 3,
-          "local": 7,
+          "carrito": 2,
+          "local": 6,
           "rio": 0,
           "bariloche": 0
         }
       ],
-      "total": 10
+      "total": 8
     },
     "prices": {
       "withoutVat": 79900,
@@ -20853,7 +20846,7 @@
     "image": "assets/50160BSNG.jpg",
     "stock": {
       "carrito": 24,
-      "local": 35,
+      "local": 33,
       "rio": 0,
       "bariloche": 34,
       "sizes": [
@@ -20867,7 +20860,7 @@
         {
           "size": "M",
           "carrito": 12,
-          "local": 10,
+          "local": 9,
           "rio": 0,
           "bariloche": 9
         },
@@ -20881,12 +20874,12 @@
         {
           "size": "XL",
           "carrito": 5,
-          "local": 10,
+          "local": 9,
           "rio": 0,
           "bariloche": 9
         }
       ],
-      "total": 93
+      "total": 91
     },
     "prices": {
       "withoutVat": 79900,
@@ -21319,14 +21312,14 @@
     "image": "assets/53142BQDO.jpg",
     "stock": {
       "carrito": 15,
-      "local": 13,
+      "local": 12,
       "rio": 5,
       "bariloche": 8,
       "sizes": [
         {
           "size": "L",
           "carrito": 3,
-          "local": 2,
+          "local": 1,
           "rio": 2,
           "bariloche": 2
         },
@@ -21352,7 +21345,7 @@
           "bariloche": 1
         }
       ],
-      "total": 41
+      "total": 40
     },
     "prices": {
       "withoutVat": 179900,
@@ -21373,7 +21366,7 @@
     "image": "assets/53142RPWE.jpg",
     "stock": {
       "carrito": 20,
-      "local": 11,
+      "local": 10,
       "rio": 5,
       "bariloche": 8,
       "sizes": [
@@ -21387,7 +21380,7 @@
         {
           "size": "M",
           "carrito": 7,
-          "local": 3,
+          "local": 2,
           "rio": 2,
           "bariloche": 4
         },
@@ -21406,7 +21399,7 @@
           "bariloche": 3
         }
       ],
-      "total": 44
+      "total": 43
     },
     "prices": {
       "withoutVat": 179900,
@@ -21596,7 +21589,7 @@
     "image": "assets/53320MRLB.jpg",
     "stock": {
       "carrito": 7,
-      "local": 7,
+      "local": 6,
       "rio": 0,
       "bariloche": 7,
       "sizes": [
@@ -21606,13 +21599,6 @@
           "local": 5,
           "rio": 0,
           "bariloche": 3
-        },
-        {
-          "size": "M",
-          "carrito": 1,
-          "local": 0,
-          "rio": 0,
-          "bariloche": 0
         },
         {
           "size": "S",
@@ -21629,7 +21615,7 @@
           "bariloche": 3
         }
       ],
-      "total": 21
+      "total": 20
     },
     "prices": {
       "withoutVat": 209900,
@@ -21648,14 +21634,14 @@
     "image": "assets/53320RDVA.jpg",
     "stock": {
       "carrito": 7,
-      "local": 14,
+      "local": 13,
       "rio": 0,
       "bariloche": 7,
       "sizes": [
         {
           "size": "L",
           "carrito": 4,
-          "local": 5,
+          "local": 4,
           "rio": 0,
           "bariloche": 3
         },
@@ -21681,7 +21667,7 @@
           "bariloche": 3
         }
       ],
-      "total": 28
+      "total": 27
     },
     "prices": {
       "withoutVat": 209900,
@@ -22336,7 +22322,7 @@
     "image": "assets/55417CSC.jpg",
     "stock": {
       "carrito": 51,
-      "local": 28,
+      "local": 27,
       "rio": 6,
       "bariloche": 22,
       "sizes": [
@@ -22364,7 +22350,7 @@
         {
           "size": "2",
           "carrito": 4,
-          "local": 5,
+          "local": 4,
           "rio": 1,
           "bariloche": 3
         },
@@ -22390,7 +22376,7 @@
           "bariloche": 3
         }
       ],
-      "total": 107
+      "total": 106
     },
     "prices": {
       "withoutVat": 219900,
@@ -22713,14 +22699,14 @@
       "carrito": 10,
       "local": 14,
       "rio": 0,
-      "bariloche": 10,
+      "bariloche": 9,
       "sizes": [
         {
           "size": "L",
           "carrito": 3,
           "local": 3,
           "rio": 0,
-          "bariloche": 2
+          "bariloche": 1
         },
         {
           "size": "M",
@@ -22751,7 +22737,7 @@
           "bariloche": 1
         }
       ],
-      "total": 34
+      "total": 33
     },
     "prices": {
       "withoutVat": 199900,
@@ -22955,7 +22941,7 @@
     "image": "assets/57022SHML.jpg",
     "stock": {
       "carrito": 19,
-      "local": 19,
+      "local": 16,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
@@ -22969,14 +22955,14 @@
         {
           "size": "M",
           "carrito": 5,
-          "local": 3,
+          "local": 1,
           "rio": 0,
           "bariloche": 0
         },
         {
           "size": "S",
           "carrito": 4,
-          "local": 5,
+          "local": 4,
           "rio": 0,
           "bariloche": 0
         },
@@ -22995,7 +22981,7 @@
           "bariloche": 0
         }
       ],
-      "total": 38
+      "total": 35
     },
     "prices": {
       "withoutVat": 139900,
@@ -23015,14 +23001,14 @@
     "color": "TCLN",
     "image": "assets/57022TCLN.jpg",
     "stock": {
-      "carrito": 22,
+      "carrito": 21,
       "local": 14,
       "rio": 0,
       "bariloche": 7,
       "sizes": [
         {
           "size": "L",
-          "carrito": 6,
+          "carrito": 5,
           "local": 4,
           "rio": 0,
           "bariloche": 4
@@ -23056,7 +23042,7 @@
           "bariloche": 0
         }
       ],
-      "total": 43
+      "total": 42
     },
     "prices": {
       "withoutVat": 139900,
@@ -23331,7 +23317,7 @@
     "image": "assets/57450BLK.jpg",
     "stock": {
       "carrito": 20,
-      "local": 16,
+      "local": 15,
       "rio": 0,
       "bariloche": 13,
       "sizes": [
@@ -23345,26 +23331,26 @@
         {
           "size": "M",
           "carrito": 6,
-          "local": 5,
+          "local": 4,
           "rio": 0,
           "bariloche": 2
         },
         {
           "size": "S",
           "carrito": 2,
-          "local": 1,
+          "local": 2,
           "rio": 0,
           "bariloche": 3
         },
         {
           "size": "XL",
           "carrito": 4,
-          "local": 6,
+          "local": 5,
           "rio": 0,
           "bariloche": 4
         }
       ],
-      "total": 49
+      "total": 48
     },
     "prices": {
       "withoutVat": 199900,
@@ -23435,7 +23421,7 @@
     "image": "assets/57505BLK.jpg",
     "stock": {
       "carrito": 12,
-      "local": 14,
+      "local": 13,
       "rio": 0,
       "bariloche": 5,
       "sizes": [
@@ -23449,7 +23435,7 @@
         {
           "size": "M",
           "carrito": 4,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 2
         },
@@ -23475,7 +23461,7 @@
           "bariloche": 0
         }
       ],
-      "total": 31
+      "total": 30
     },
     "prices": {
       "withoutVat": 154900,
@@ -23913,7 +23899,7 @@
     "color": "BOB",
     "image": "assets/58049BOB.jpg",
     "stock": {
-      "carrito": 14,
+      "carrito": 13,
       "local": 15,
       "rio": 5,
       "bariloche": 2,
@@ -23927,7 +23913,7 @@
         },
         {
           "size": "M",
-          "carrito": 4,
+          "carrito": 3,
           "local": 2,
           "rio": 2,
           "bariloche": 0
@@ -23954,7 +23940,7 @@
           "bariloche": 1
         }
       ],
-      "total": 36
+      "total": 35
     },
     "prices": {
       "withoutVat": 159900,
@@ -23975,7 +23961,7 @@
     "image": "assets/58049BSNG.jpg",
     "stock": {
       "carrito": 11,
-      "local": 13,
+      "local": 12,
       "rio": 6,
       "bariloche": 3,
       "sizes": [
@@ -23989,7 +23975,7 @@
         {
           "size": "M",
           "carrito": 5,
-          "local": 4,
+          "local": 3,
           "rio": 2,
           "bariloche": 0
         },
@@ -24015,7 +24001,7 @@
           "bariloche": 0
         }
       ],
-      "total": 33
+      "total": 32
     },
     "prices": {
       "withoutVat": 159900,
@@ -24097,21 +24083,21 @@
     "image": "assets/58056CHFG.jpg",
     "stock": {
       "carrito": 24,
-      "local": 10,
+      "local": 8,
       "rio": 0,
-      "bariloche": 8,
+      "bariloche": 7,
       "sizes": [
         {
           "size": "L",
           "carrito": 4,
-          "local": 2,
+          "local": 1,
           "rio": 0,
-          "bariloche": 2
+          "bariloche": 1
         },
         {
           "size": "M",
           "carrito": 8,
-          "local": 3,
+          "local": 1,
           "rio": 0,
           "bariloche": 2
         },
@@ -24125,7 +24111,7 @@
         {
           "size": "XL",
           "carrito": 4,
-          "local": 2,
+          "local": 3,
           "rio": 0,
           "bariloche": 2
         },
@@ -24137,7 +24123,7 @@
           "bariloche": 1
         }
       ],
-      "total": 42
+      "total": 39
     },
     "prices": {
       "withoutVat": 129900,
@@ -24158,21 +24144,21 @@
     "image": "assets/58056CHNN.jpg",
     "stock": {
       "carrito": 16,
-      "local": 12,
+      "local": 10,
       "rio": 5,
       "bariloche": 4,
       "sizes": [
         {
           "size": "L",
           "carrito": 4,
-          "local": 3,
+          "local": 2,
           "rio": 2,
           "bariloche": 1
         },
         {
           "size": "M",
           "carrito": 6,
-          "local": 2,
+          "local": 1,
           "rio": 2,
           "bariloche": 1
         },
@@ -24198,7 +24184,7 @@
           "bariloche": 1
         }
       ],
-      "total": 37
+      "total": 35
     },
     "prices": {
       "withoutVat": 129900,
@@ -24218,21 +24204,21 @@
     "color": "CYMK",
     "image": "assets/58056CYMK.jpg",
     "stock": {
-      "carrito": 23,
-      "local": 9,
+      "carrito": 21,
+      "local": 8,
       "rio": 6,
       "bariloche": 0,
       "sizes": [
         {
           "size": "L",
-          "carrito": 4,
-          "local": 1,
+          "carrito": 3,
+          "local": 0,
           "rio": 2,
           "bariloche": 0
         },
         {
           "size": "M",
-          "carrito": 7,
+          "carrito": 6,
           "local": 1,
           "rio": 2,
           "bariloche": 0
@@ -24259,7 +24245,7 @@
           "bariloche": 0
         }
       ],
-      "total": 38
+      "total": 35
     },
     "prices": {
       "withoutVat": 129900,
@@ -24457,7 +24443,7 @@
     "image": "assets/58162VLKH.jpg",
     "stock": {
       "carrito": 18,
-      "local": 17,
+      "local": 16,
       "rio": 0,
       "bariloche": 9,
       "sizes": [
@@ -24478,7 +24464,7 @@
         {
           "size": "4",
           "carrito": 6,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 4
         },
@@ -24497,7 +24483,7 @@
           "bariloche": 2
         }
       ],
-      "total": 44
+      "total": 43
     },
     "prices": {
       "withoutVat": 149900,
@@ -24663,20 +24649,20 @@
     "color": "BLK",
     "image": "assets/59179BLK.jpg",
     "stock": {
-      "carrito": 8,
+      "carrito": 7,
       "local": 6,
       "rio": 0,
-      "bariloche": 7,
+      "bariloche": 6,
       "sizes": [
         {
           "size": "ALL",
-          "carrito": 8,
+          "carrito": 7,
           "local": 6,
           "rio": 0,
-          "bariloche": 7
+          "bariloche": 6
         }
       ],
-      "total": 21
+      "total": 19
     },
     "prices": {
       "withoutVat": 59900,
@@ -24756,20 +24742,20 @@
     "color": "DGCL",
     "image": "assets/59250DGCL.jpg",
     "stock": {
-      "carrito": 7,
+      "carrito": 6,
       "local": 8,
       "rio": 0,
       "bariloche": 7,
       "sizes": [
         {
           "size": "ALL",
-          "carrito": 7,
+          "carrito": 6,
           "local": 8,
           "rio": 0,
           "bariloche": 7
         }
       ],
-      "total": 22
+      "total": 21
     },
     "prices": {
       "withoutVat": 99900,
@@ -24949,14 +24935,14 @@
       "carrito": 20,
       "local": 17,
       "rio": 0,
-      "bariloche": 9,
+      "bariloche": 8,
       "sizes": [
         {
           "size": "12M",
           "carrito": 4,
           "local": 3,
           "rio": 0,
-          "bariloche": 1
+          "bariloche": 0
         },
         {
           "size": "18M",
@@ -24994,7 +24980,7 @@
           "bariloche": 2
         }
       ],
-      "total": 46
+      "total": 45
     },
     "prices": {
       "withoutVat": 109900,
@@ -25081,7 +25067,7 @@
     "image": "assets/60279TTCE.jpg",
     "stock": {
       "carrito": 22,
-      "local": 10,
+      "local": 9,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
@@ -25109,7 +25095,7 @@
         {
           "size": "3T",
           "carrito": 3,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 0
         },
@@ -25128,7 +25114,7 @@
           "bariloche": 0
         }
       ],
-      "total": 32
+      "total": 31
     },
     "prices": {
       "withoutVat": 69900,
@@ -26387,16 +26373,16 @@
     "image": "assets/65465PCHS.jpg",
     "stock": {
       "carrito": 17,
-      "local": 15,
+      "local": 14,
       "rio": 0,
-      "bariloche": 8,
+      "bariloche": 7,
       "sizes": [
         {
           "size": "L",
           "carrito": 3,
           "local": 3,
           "rio": 0,
-          "bariloche": 2
+          "bariloche": 1
         },
         {
           "size": "M",
@@ -26408,7 +26394,7 @@
         {
           "size": "S",
           "carrito": 4,
-          "local": 3,
+          "local": 2,
           "rio": 0,
           "bariloche": 1
         },
@@ -26427,7 +26413,7 @@
           "bariloche": 2
         }
       ],
-      "total": 40
+      "total": 38
     },
     "prices": {
       "withoutVat": 139900,
@@ -26522,19 +26508,19 @@
     "image": "assets/66032BLGL.jpg",
     "stock": {
       "carrito": 8,
-      "local": 10,
+      "local": 9,
       "rio": 1,
       "bariloche": 6,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 8,
-          "local": 10,
+          "local": 9,
           "rio": 1,
           "bariloche": 6
         }
       ],
-      "total": 25
+      "total": 24
     },
     "prices": {
       "withoutVat": 64900,
@@ -26584,19 +26570,19 @@
     "image": "assets/66032TCWI.jpg",
     "stock": {
       "carrito": 8,
-      "local": 8,
+      "local": 6,
       "rio": 0,
       "bariloche": 10,
       "sizes": [
         {
           "size": "ALL",
           "carrito": 8,
-          "local": 8,
+          "local": 6,
           "rio": 0,
           "bariloche": 10
         }
       ],
-      "total": 26
+      "total": 24
     },
     "prices": {
       "withoutVat": 64900,
@@ -26711,7 +26697,7 @@
       "carrito": 2,
       "local": 7,
       "rio": 0,
-      "bariloche": 4,
+      "bariloche": 3,
       "sizes": [
         {
           "size": "12M",
@@ -26725,7 +26711,7 @@
           "carrito": 0,
           "local": 3,
           "rio": 0,
-          "bariloche": 1
+          "bariloche": 0
         },
         {
           "size": "5T",
@@ -26735,7 +26721,7 @@
           "bariloche": 1
         }
       ],
-      "total": 13
+      "total": 12
     },
     "prices": {
       "withoutVat": 59900,
@@ -27201,7 +27187,7 @@
     "image": "assets/67036KALB.jpg",
     "stock": {
       "carrito": 16,
-      "local": 7,
+      "local": 6,
       "rio": 0,
       "bariloche": 7,
       "sizes": [
@@ -27229,7 +27215,7 @@
         {
           "size": "XL",
           "carrito": 4,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 2
         },
@@ -27241,7 +27227,7 @@
           "bariloche": 0
         }
       ],
-      "total": 30
+      "total": 29
     },
     "prices": {
       "withoutVat": 94900,
@@ -27606,7 +27592,7 @@
     "image": "assets/75115WSTO.jpg",
     "stock": {
       "carrito": 14,
-      "local": 11,
+      "local": 10,
       "rio": 0,
       "bariloche": 10,
       "sizes": [
@@ -27627,7 +27613,7 @@
         {
           "size": "S",
           "carrito": 4,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 2
         },
@@ -27639,7 +27625,7 @@
           "bariloche": 2
         }
       ],
-      "total": 35
+      "total": 34
     },
     "prices": {
       "withoutVat": 229900,
@@ -27720,7 +27706,7 @@
     "color": "TCLE",
     "image": "assets/75125TCLE.jpg",
     "stock": {
-      "carrito": 7,
+      "carrito": 6,
       "local": 12,
       "rio": 5,
       "bariloche": 10,
@@ -27741,7 +27727,7 @@
         },
         {
           "size": "S",
-          "carrito": 3,
+          "carrito": 2,
           "local": 4,
           "rio": 1,
           "bariloche": 4
@@ -27761,7 +27747,7 @@
           "bariloche": 1
         }
       ],
-      "total": 34
+      "total": 33
     },
     "prices": {
       "withoutVat": 229900,
@@ -28332,14 +28318,14 @@
     "image": "assets/83072BLK.jpg",
     "stock": {
       "carrito": 32,
-      "local": 43,
+      "local": 42,
       "rio": 0,
       "bariloche": 30,
       "sizes": [
         {
           "size": "30",
           "carrito": 3,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 3
         },
@@ -28400,7 +28386,7 @@
           "bariloche": 4
         }
       ],
-      "total": 105
+      "total": 104
     },
     "prices": {
       "withoutVat": 274900,
@@ -28447,7 +28433,7 @@
         {
           "size": "34",
           "carrito": 3,
-          "local": 1,
+          "local": 2,
           "rio": 0,
           "bariloche": 2
         },
@@ -28461,7 +28447,7 @@
         {
           "size": "36",
           "carrito": 4,
-          "local": 6,
+          "local": 5,
           "rio": 0,
           "bariloche": 3
         },
@@ -28579,7 +28565,7 @@
     "image": "assets/83083SMDB.jpg",
     "stock": {
       "carrito": 23,
-      "local": 36,
+      "local": 37,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
@@ -28600,7 +28586,7 @@
         {
           "size": "32",
           "carrito": 3,
-          "local": 3,
+          "local": 4,
           "rio": 0,
           "bariloche": 0
         },
@@ -28647,7 +28633,7 @@
           "bariloche": 0
         }
       ],
-      "total": 59
+      "total": 60
     },
     "prices": {
       "withoutVat": 239900,
@@ -29054,14 +29040,14 @@
     "color": "FGE",
     "image": "assets/84243FGE.jpg",
     "stock": {
-      "carrito": 22,
+      "carrito": 21,
       "local": 12,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
         {
           "size": "L",
-          "carrito": 7,
+          "carrito": 6,
           "local": 1,
           "rio": 0,
           "bariloche": 0
@@ -29088,7 +29074,7 @@
           "bariloche": 0
         }
       ],
-      "total": 34
+      "total": 33
     },
     "prices": {
       "withoutVat": 349900,
@@ -29225,14 +29211,14 @@
     "image": "assets/84623BLSG.jpg",
     "stock": {
       "carrito": 42,
-      "local": 20,
+      "local": 19,
       "rio": 0,
       "bariloche": 14,
       "sizes": [
         {
           "size": "L",
           "carrito": 15,
-          "local": 6,
+          "local": 5,
           "rio": 0,
           "bariloche": 3
         },
@@ -29258,7 +29244,7 @@
           "bariloche": 4
         }
       ],
-      "total": 76
+      "total": 75
     },
     "prices": {
       "withoutVat": 499900,
@@ -29839,7 +29825,7 @@
     "image": "assets/85246QVLT.jpg",
     "stock": {
       "carrito": 27,
-      "local": 7,
+      "local": 6,
       "rio": 3,
       "bariloche": 6,
       "sizes": [
@@ -29860,7 +29846,7 @@
         {
           "size": "S",
           "carrito": 8,
-          "local": 2,
+          "local": 1,
           "rio": 1,
           "bariloche": 2
         },
@@ -29879,7 +29865,7 @@
           "bariloche": 1
         }
       ],
-      "total": 43
+      "total": 42
     },
     "prices": {
       "withoutVat": 389900,
@@ -30389,7 +30375,7 @@
     "image": "assets/85670ORPL.jpg",
     "stock": {
       "carrito": 20,
-      "local": 17,
+      "local": 16,
       "rio": 0,
       "bariloche": 13,
       "sizes": [
@@ -30410,7 +30396,7 @@
         {
           "size": "S",
           "carrito": 4,
-          "local": 2,
+          "local": 1,
           "rio": 0,
           "bariloche": 2
         },
@@ -30422,7 +30408,7 @@
           "bariloche": 3
         }
       ],
-      "total": 50
+      "total": 49
     },
     "prices": {
       "withoutVat": 349900,
@@ -30441,7 +30427,7 @@
     "image": "assets/85675BSNG.jpg",
     "stock": {
       "carrito": 12,
-      "local": 11,
+      "local": 12,
       "rio": 0,
       "bariloche": 12,
       "sizes": [
@@ -30455,7 +30441,7 @@
         {
           "size": "M",
           "carrito": 3,
-          "local": 4,
+          "local": 5,
           "rio": 0,
           "bariloche": 3
         },
@@ -30481,7 +30467,7 @@
           "bariloche": 1
         }
       ],
-      "total": 35
+      "total": 36
     },
     "prices": {
       "withoutVat": 349900,
@@ -30788,7 +30774,7 @@
     "image": "assets/85700BSNG.jpg",
     "stock": {
       "carrito": 11,
-      "local": 5,
+      "local": 4,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
@@ -30802,7 +30788,7 @@
         {
           "size": "4",
           "carrito": 4,
-          "local": 1,
+          "local": 0,
           "rio": 0,
           "bariloche": 0
         },
@@ -30821,7 +30807,7 @@
           "bariloche": 0
         }
       ],
-      "total": 16
+      "total": 15
     },
     "prices": {
       "withoutVat": 249900,
@@ -30899,7 +30885,7 @@
     "image": "assets/86187BLSG.jpg",
     "stock": {
       "carrito": 13,
-      "local": 11,
+      "local": 10,
       "rio": 0,
       "bariloche": 0,
       "sizes": [
@@ -30913,7 +30899,7 @@
         {
           "size": "M",
           "carrito": 4,
-          "local": 4,
+          "local": 3,
           "rio": 0,
           "bariloche": 0
         },
@@ -30932,7 +30918,7 @@
           "bariloche": 0
         }
       ],
-      "total": 24
+      "total": 23
     },
     "prices": {
       "withoutVat": 269900,
@@ -30952,7 +30938,7 @@
     "color": "BLSG",
     "image": "assets/86623BLSG.jpg",
     "stock": {
-      "carrito": 29,
+      "carrito": 28,
       "local": 13,
       "rio": 0,
       "bariloche": 0,
@@ -30966,7 +30952,7 @@
         },
         {
           "size": "31",
-          "carrito": 3,
+          "carrito": 2,
           "local": 1,
           "rio": 0,
           "bariloche": 0
@@ -31021,7 +31007,7 @@
           "bariloche": 0
         }
       ],
-      "total": 42
+      "total": 41
     },
     "prices": {
       "withoutVat": 159900,
